@@ -28,4 +28,8 @@ The following are the recommended installation options for this workshop:
 
 5) Configuring terminal emulator screen - Choose "use MinTTY"
 
+### Installing Python
+
+This workshop assumes that you have installed python and are generally comfortable with it's usage. If this is not the case you can follow the steps from this [Python Workshop for Beginners](http://wiki.openhatch.org/Windows_set_up_Python_(Anaconda))
+
 Once you've completed these steps you can move on to the [[Part 2: Setup your Repository]] page.
