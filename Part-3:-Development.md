@@ -1,8 +1,8 @@
-Assuming you correctly set up your repositories (remote and local), you are now ready to try some feature development!
+Assuming you correctly set up your repositories (remote and local), you are now ready to try some development!
 
-For this workshop, we're going to start with something simple: writing an event post. If you go to the [WiCS website](http://wics.uwaterloo.ca), you'll see that we make posts for all of our events. To try your hand at making changes
-and committing to a git repository, you're going to write up a post for an event you would like to see WiCS run. This
-can be _anything_ at _any place_ so feel free to get creative! And if it's something cool and viable, we might even end up running it. Take a little time to come up with some ideas, times and places for your event. Then go ahead with the following steps:
+As mentioned earlier, this workshop repository contains a small open source python project called Caduceus. In the README, you will find some information about installing and using Caduceus. In general, most open source projects will have a README containing at least this much information. Many projects will also have docs detailing how to contribute, and what the developer workflow for the project is. Always read the docs before you start development! If you are brand new to python and need some more information before diving into development, you can checkout the curriculum at this [Python Workshop for Beginners](http://wiki.openhatch.org/PWFB).
+
+For this workshop, I've created a few issues to try your hand at. If you navigate to the `issues` tab above, you will see I have created five issues and labelled them based on python skill level. In this case "beginner" means that you have hardly used python before at all. Pick any of the five issues you think would be doable and follow the steps below:
 
 ### Updating your Repository
 
@@ -17,7 +17,7 @@ git push origin master      # Update your remote `origin` repository
 
 ### Making a New Branch
 
-Like I mentioned in the Intro to Git page, it's good practice to make a new branch before starting on a new feature (Insert Anna's coop horror story here). 
+Like I mentioned in the Intro to Git page, it's good practice to make a new branch before starting on a new feature. 
 To do this just run the following command:
 
 ```
@@ -25,7 +25,7 @@ git checkout -b "name-of-feature"
 ```
 
 This will create a new branch called "name-of-feature" and will switch to using that branch as where you're working 
-right now. In this case, you can just put the name of your event as the branch name.
+right now. In this case, you can put something like "issue-1" based on the number of the issue you are working on.
 
 Note that the single command above is shorthand for the following two commands:
 
@@ -36,26 +36,22 @@ git checkout "name-of-feature"
 
 You may use either.
 
-### Writing up an Event Post
+### Making Changes
 
 A great thing about working on an open source git repository, is that you have access to all the code written by anyone else in that repo. This is super helpful for when you need to learn about the conventions used in that repository during feature development.  
 
-For example, on the WiCS website, all of our event posts follow a very specific naming convention and outline, and they are all written in Markdown, a markup language that can be used to generate HTML. While writing your event post, you may find this [Markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) useful. To learn how to format your event post, find one of the past posts and review it. (Hint: try `cd content/W2016`) Note that the `README.md` file contains detailed instructions to help you out!
+Poke around all the file in the repository to get a feel for how they all interact with each other. When you make your changes try to follow any patterns you see. For example, in Caduceus, we capitalize every word in a class name, so any classes you create should follow this convention.
 
-Once you have reviewed our naming and formatting conventions, you can go ahead and create the file:
+Once you have reviewed our naming and programming conventions, you can go ahead and make whatever changes the issue you chose requires!
 
-```
-touch "name-of-file.md"   # Creates an empty file named "name-of-file.md" if it doesn't exist
-```
-
-Open the file you just created in your text editor and write up your post!
+Open up the files in your chosen text editors and get to work. Once you've made your changes, reinstall Caduceus with pip and use the example.py script to test if your changes work!
 
 ### Adding and Committing your Changes
 
-Once you are happy with your file, you can add and commit your changes to the repository. First, tell git to track the file:
+Once you are happy with your files, you can add and commit your changes to the repository. First, tell git to track the files:
 
 ```
-git add filename
+git add filename1 filename2 #...
 ```
 
 Always add specific files. Doing things like `git add *` or `git add --all` may accidentally include some messy files you don't want.
