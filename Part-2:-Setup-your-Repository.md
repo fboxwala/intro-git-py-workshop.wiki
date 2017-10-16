@@ -39,4 +39,4 @@ git remote add upstream https://github.com/wics-uw/git-workshop-W16.git
 
 This step is necessary for making sure your repo is up to date with the shared public repository.
 
-Once your repository is all set up, move on to [[Part 3: Feature Development]].
+Once your repository is all set up, move on to [[Part 3: Development]].
