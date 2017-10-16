@@ -1,7 +1,7 @@
 Welcome to the intro-git-py-workshop wiki!
 
 This goal of this workshop is to introduce participants with little or no experience with git and github to 
-open-source projects. Participants will learn how to submit a pull request to an open source python project, and 
+open source projects. Participants will learn how to submit a pull request to an open source python project, and 
 all the steps required to get there. Hopefully participants will be able to expand and apply this knowledge to contribute to other open-source projects in the future.
 
 All the documentation and instructions for the workshop can be found in this repository.
