@@ -2,14 +2,13 @@ Git is a software project that provides a _distributed version control system_ f
 
 Basically, git and GitHub makes it easy for many people to contribute to a software project (or other project).  
 
-To explain with an example, the [source code](https://github.com/wics-uw/website) for the [WiCS website](http://wics.uwaterloo.ca) is a public git repository. The repository contains all of the code and content we've written for the website, and all the history of every change we've ever made to it. The repository you are in right now is just a copy of the code there - minus the history of changes. We'll refer to the WiCS website as an example 
-for the rest of the workshop.
+To explain with an example, the repository containing this wiki is a public git repository. It contains all of the code for a small python project called Caduceus, and all the history of every change ever made to the project. We'll refer to Caduceus as an example for the remainder of the workshop.
 
 ### Repositories
 
 In order to host a project on GitHub, you'll need a repository or "repo" for it to live in. Think of a repo as the folder that you keep your project in; it contains all the project files as well as any documentation. 
 
-Repos are either public or private. In a public repo, anyone can see the code you've written as opposed to a private repo  that is, well, private. For example, many people host the code that runs their personal sites in a public repo because they want potential employers to be able to look at the code they've written. However, if you ever host a class project on GitHub, such as your CS246 final project, you will want to host it in a private repo to avoid academic offences. GitHub offers 5 private repositories for two years for students; you can use the [UWaterloo GitLab](https://git.uwaterloo.ca) for unlimited private repositories for your personal, academic, and non-commercial use.
+Repos are either public or private. In a public repo, anyone can see the code you've written as opposed to a private repo  that is, well, private. Open source projects are hosted in public repositories so that anyone can see and contribute to the code. Corporate enterprise projects are usually hosted in private repositories.
 
 #### Remote and Local Repositories
 
@@ -29,14 +28,14 @@ Having a commit history is super useful because:
 - It helps you identify if commits break things
 - It shows you how the repository evolves with each change
 
-You can poke around the commit history of this repo, by going to Code tab > Commits, or the much more [interesting commit history](https://github.com/wics-uw/website/commits/master) of the WiCS website repository.
+You can poke around the commit history of this repo, by going to Code tab > Commits.
 
 The internals of how git handles this are too complex for the scope of this workshop. However, you can
 learn more about it [here](https://medium.com/@pierreda/understanding-git-for-real-by-exploring-the-git-directory-1e079c15b807#.cdi17fu8p). There are many blog posts you can find on the subject.
 
 ### Branches
 
-You will notice when you navigate to the code tab for any repository, you can view the branches for that repository. Our repo has 1 branch: **master**. Every git repository begins with a master branch. You can think of this as the "main" branch of your repo. In the case of WiCS, we use the master branch to track the actual code that is running the website.
+You will notice when you navigate to the code tab for any repository, you can view the branches for that repository. Our repo has 1 branch: **master**. Every git repository begins with a master branch. You can think of this as the "main" branch of your repo. In the case of open source projects, master can represent the most current stable branch of development.
 
 When you make a "branch off of master" you are creating a new _and separate_ commit path, including all the commits that the master branch does at the time of creation. Any changes on this branch will not affect your master branch unless you send them back into master by completing a merge.
 
@@ -50,7 +49,7 @@ Imagine how difficult it would be if several people were working directly on the
 
 Forks are a way for multiple people to contribute to one git project at the same time without having to coordinate their work all the time. This is the "distributed" part of the "distributed version control system." Having a "fork" of a repo means that you made a copy of a public repository that you treat as your own. To contribute back to the original repository, a developer can request that their personal or "downstream" changes are included in the original repository. Maintainers of the original or "upstream" repository can choose to accept the changes from the developer's remote fork. Forks are a concept that exist outside of git itself. In GitHub, developers submit _pull requests_ when they want to merge changes on their fork into the master branch. In GitLab, they are called _merge requests_. In many older, established software projects (such as the Linux kernel), patches are sent to a mailing list. These are all the same thing.
 
-All of the people who contribute to the WiCS website have a fork of the site. You can see my personal fork of the website [here](https://github.com/fboxwala/website). As you will notice, my fork is (hopefully) up to date with the [WiCS website repo](https://github.com/wics-uw/website), but it doesn't have to be. The two master branches should have the same content and same commit history, until either branch has a change made. If I make a change to my fork, I make a pull request to merge my changes in into the WiCS website. If someone else makes a change to the WiCS website, I update my fork to match.
+All of the people who contribute to an open source project have a fork of that project. For example, I work on the Yelp repository called [PaASTA](https://github.com/Yelp/paasta), and you can see my fork of the project [here](https://github.com/fboxwala/paasta). The two master branches should have the same content and same commit history, until either branch has a change made. If I make a change to my fork, I make a pull request to merge my changes in into PaASTA. If someone else makes a change to the PaASTA project, I update my fork to match.
 
 You will be forking this repo and making changes and submitting pull requests to it.
 
