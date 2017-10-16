@@ -6,7 +6,7 @@ Make sure you are logged in to GitHub and click the **Fork** button in the right
 
 Now you'll want to clone _your fork_ of the repository to your machine to create a local repository, so that you can work on the code.
 
-Open a terminal (for Windows users, open git bash) and navigate to a directory where you would like to put a copy of this repository. If you have never used a terminal before, you will find [this unix 101 tutorial](http://accc.uic.edu/service/shell-accounts/basic-unix) helpful. 
+Open a terminal (for Windows users, open git bash) and navigate to a directory where you would like to put a copy of this repository. If you have never used a terminal before, you will find [this unix 101 tutorial](http://www.ee.surrey.ac.uk/Teaching/Unix/unix1.html) helpful. 
 
 For example to navigate to "Documents" type:
 
@@ -17,12 +17,12 @@ cd Documents
 Now clone your repository:
 
 ```
-git clone http://github.com/username/git-workshop-W16.git
+git clone http://github.com/username/intro-git-py-workshop.git
 ```
 
 Where `username` will be replaced with your username. You can also copy this url on the top right of your repos page, next to the button that says `HTTPS`. Now that we've done this, git will automatically track the repository we cloned from as a remote repository. By default, it is called "origin".
 
-Now if you run `ls` in your directory, you will see all the files and folders located in it, including the one you just cloned, called git-workshop-W16. `cd git-workshop-W16` to change into that directory.
+Now if you run `ls` in your directory, you will see all the files and folders located in it, including the one you just cloned, called intro-git-py-workshop. `cd intro-git-py-workshop` to change into that directory.
 
 Now you have to tell git your name and email, so it knows who is making contributions.
 
