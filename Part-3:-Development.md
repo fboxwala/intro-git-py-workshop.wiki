@@ -2,7 +2,7 @@ Assuming you correctly set up your repositories (remote and local), you are now 
 
 As mentioned earlier, this workshop repository contains a small open source python project called Caduceus. In the README, you will find some information about installing and using Caduceus. In general, most open source projects will have a README containing at least this much information. Many projects will also have docs detailing how to contribute, and what the developer workflow for the project is. Always read the docs before you start development! If you are brand new to python and need some more information before diving into development, you can checkout the curriculum at this [Python Workshop for Beginners](http://wiki.openhatch.org/PWFB).
 
-For this workshop, I've created a few issues to try your hand at. If you navigate to the `issues` tab above, you will see I have created five issues and labelled them based on python skill level. In this case "beginner" means that you have hardly used python before at all. Pick any of the five issues you think would be doable and follow the steps below:
+For this workshop, I've created a few issues to try your hand at. If you navigate to the `issues` tab above, you will see I have created five issues and labelled them based on python skill level. In this case "beginner" means that you have hardly used python before at all. Pick any of the six issues you think would be doable and follow the steps below:
 
 ### Updating your Repository
 
