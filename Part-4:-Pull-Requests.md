@@ -35,7 +35,7 @@ We will not be merging PRs into the master branch of this repository, because th
 
 ### Making Changes to a Pull Request
 
-After you submit your PR, other contributors might add comments asking you to change things. If someone asks you to make a small change to the file you're submitting, such as editing a typo, you can just make the changes in your local repo and do this:
+After you submit your PR, other contributors might add comments asking you to change things. If someone asks you to make a **small change to the file you're submitting,** such as editing a typo, you can just make the changes in your local repo and do this:
 
 ```
 git status                     # See what's been changed
@@ -44,7 +44,7 @@ git commit --amend --no-edit   # Amend your previous commit without editing the 
 git push origin HEAD -f        # **Force-push** (-f) your changes back to GitHub 
 ```
 
-Other changes you could potentially be asked to make might require you to add new commits. Sometimes you might end up adding too many commits, and you'll be asked to squash them (see [[Squashing Commits]]).
+Otherwise, changes you could potentially be asked to make will require you to add new commits. Sometimes you might end up adding too many commits, and you'll be asked to squash them (see [[Squashing Commits]]).
 
 If there is a problem with your commits that requires [[Resetting a Branch]], you could be asked to do that, too. 
 
