@@ -17,7 +17,7 @@ cd Documents
 Now clone your repository:
 
 ```
-git clone http://github.com/username/intro-git-py-workshop.git
+git clone https://github.com/username/intro-git-py-workshop.git
 ```
 
 Where `username` will be replaced with your username. You can also copy this url on the top right of your repos page, next to the button that says `HTTPS`. Now that we've done this, git will automatically track the repository we cloned from as a remote repository. By default, it is called "origin".
