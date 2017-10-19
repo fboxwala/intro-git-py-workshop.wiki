@@ -34,7 +34,7 @@ git config user.email "you@you.com
 Finally, add _this_ repo (and not your remote fork) as an `upstream` remote repository.
 
 ```
-git remote add upstream https://github.com/fboxwala/git-workshop-W16.git
+git remote add upstream https://github.com/fboxwala/intro-git-py-workshop.git
 ```
 
 This step is necessary for making sure your repo is up to date with the shared public repository.
