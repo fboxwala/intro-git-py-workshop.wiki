@@ -7,3 +7,5 @@ This workshop has barely scratched the surface of Git and Open Source software. 
 - Apply for an [Outreachy Internship](http://outreachy.org/)
 - Work your way through the curriculum for the [Python Workshop for Beginners](http://wiki.openhatch.org/PWFB) to get better at python
 - Look up stuff about git and read it! This is actually way more interesting than it sounds I promise
+
+Thanks for working through my curriculum! I hope you enjoyed it. If you want to help me make future versions of this workshop better, please consider taking [this survey](https://goo.gl/forms/i11JfJa3N6TIHUcr1).
