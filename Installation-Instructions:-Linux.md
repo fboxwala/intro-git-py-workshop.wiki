@@ -13,4 +13,4 @@ Also make sure you have a text editor that you are comfortable with. For somethi
 [Atom](http://atom.io). I do recommend that in the future you learn to use either Vim or Emacs, but I will not be teaching them in this workshop.
 
 
-Once you've completed these steps you can move on to the [[Part 1: Intro to Git]] page.
+Once you've completed these steps you can move on to the [[Part 2: Setup your Repository]] page.
